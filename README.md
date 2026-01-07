@@ -37,8 +37,11 @@ Descarga la aplicación desde Google Play Store:
 ## 🖼️ Capturas de Pantalla
 
 <div align="center">
-  <img src="Images/Principal.png" alt="Pantalla Principal" width="300"/>
-  <img src="Images/Principal-2.png" alt="Pantalla Secundaria" width="300"/>
+  <img src="Images/Principal.png" alt="Pantalla Principal" width="400"/>
+</div>
+
+<div align="center">
+  <img src="Images/Principal-2.png" alt="Pantalla Secundaria" width="400"/>
 </div>
 
 ## 🛠️ Tecnologías Utilizadas
